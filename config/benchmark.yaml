@@ -1,0 +1,23 @@
+map:
+  file: maps/maze_barn_hard.csv
+  resolution: 0.2
+
+dataset:
+  source: demo_maze
+  trajectory_file: datasets/demo_trajectory.csv
+  notes: "Demo trajectory follows a hard maze-like route. Replace this with OpenLORIS, MIT Stata, or BARN-derived trajectories when available."
+
+mission_manager:
+  publish_period_sec: 18.0
+  repeat: true
+
+missions:
+  - name: atrium_to_loading_dock
+    pickup: [0.4, 0.4]
+    dropoff: [12.4, 8.2]
+  - name: loading_dock_to_lab_storage
+    pickup: [12.4, 8.2]
+    dropoff: [2.2, 6.8]
+  - name: lab_storage_to_server_room
+    pickup: [2.2, 6.8]
+    dropoff: [10.6, 2.4]

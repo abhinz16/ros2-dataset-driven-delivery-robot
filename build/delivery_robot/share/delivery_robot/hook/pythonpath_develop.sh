@@ -1,0 +1,3 @@
+# generated from colcon_core/shell/template/hook_prepend_value.sh.em
+
+_colcon_prepend_unique_value PYTHONPATH "/home/abhi/Documents/ros2_jazzy_delivery_robot_dataset_tools_verified/ros2_jazzy_delivery_robot/build/delivery_robot"

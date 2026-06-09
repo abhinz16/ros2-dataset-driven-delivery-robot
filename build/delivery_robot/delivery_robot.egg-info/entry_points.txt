@@ -1,0 +1,8 @@
+[console_scripts]
+dataset_publisher = delivery_robot.dataset_publisher_node:main
+delivery_controller = delivery_robot.delivery_controller_node:main
+mission_logger = delivery_robot.mission_logger_node:main
+mission_manager = delivery_robot.mission_manager_node:main
+obstacle_monitor = delivery_robot.obstacle_monitor_node:main
+route_planner = delivery_robot.route_planner_node:main
+state_estimator = delivery_robot.state_estimator_node:main
