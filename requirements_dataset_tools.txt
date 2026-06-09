@@ -1,0 +1,6 @@
+requests
+tqdm
+Pillow
+numpy
+huggingface_hub
+gdown
